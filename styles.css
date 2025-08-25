@@ -1,0 +1,69 @@
+body{
+            background-color: beige;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            font-size: x-large;
+            text-align: center;
+            list-style-position: inside;
+            ;
+}
+/* classe da divisão*/
+
+ .myDiv1 {
+                border: 5px solid black;
+        background-color: bisque;
+              text-align: center;
+            }  
+/* classe do título da foto do templo*/
+.foto {
+                border: 5px solid black;    
+                text-align: center;
+                font-weight: bolder;
+                font-size: xx-large;
+                background-color: bisque;
+}
+/* id que centraliza foto*/
+#pngtemplo {
+                text-align: center;
+                
+}
+/*seletor de atributo que deixa o p justificado e com background */
+[data] {
+                text-align: justify;
+                text-indent: 50px;
+                background-color: bisque;
+}
+/* pseudo-classe que deixa hyperlink com efeitos*/
+a:hover{
+                color: red;
+                text-decoration: wavy underline;
+}
+/* pseudo-elemento que estiliza a legenda das listas*/
+legend::first-line{
+                font-weight: bolder;
+                font-size: xx-large;
+                background-color: bisque;
+}
+/*seletor de atributo que possui target que nesse caso leva para uma próxima página */
+a[target="_blank"]{
+                font-weight: bolder;
+                font-size: x-large;
+                background-color: bisque;
+}
+/* estiliza tabela, cabeçalho e dados*/
+table, th, td {
+                border: 2px solid black;
+                border-collapse: collapse;
+                background-color: bisque;
+                font-size: large;
+                margin-left: auto;
+                margin-right: auto;                
+}
+/* centraliza itens da lista  */
+li {
+                text-align: justify;
+                margin-left: 35%;
+                margin-right: 35%;
+                               
+                
+}
